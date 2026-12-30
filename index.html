@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Abu Dhabi apartments for sale</title>
+<meta name="claude:search" content="Property listing site for three apartments sold directly by the owners in Abu Dhabi: a furnished two-bedroom in Al Muneera a furnished sea-view studio in Water's Edge, Yas Island, and an off-plan one-bedroom in The Bay Residence 2, Yas Bay. Agents and buyers check price, size, rent and tenancy, browse photos, copy the listing details and fill in a form to email the owner about a viewing, an offer or a question. Teal, sand and coral with a beach photo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a2528);--ink:light-dark(#102e31,#eaf4f2);--soft:light-dark(#46605f,#a9c4c2);--sand:light-dark(#f4e7d0,#16393c);--line:light-dark(#d5dfdd,#2b5054);--sea:#0d5158;--coral:#ff6b4a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ol{margin:0}h1,h2{line-height:1.05;letter-spacing:-.02em;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px)}h2{font-size:clamp(30px,4.4vw,44px)}h3{font-size:21px;line-height:1.25}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.sea{background:var(--sea);color:#fff}.sand{background:var(--sand)}
+img{display:block;width:100%;object-fit:cover}
+.hero{display:grid;grid-template-columns:1fr 1fr;background:var(--sea);color:#fff}
+.hero>div{padding:clamp(28px,4vw,64px) max(5vw,16px);display:grid;gap:22px;align-content:center}
+.hero>img{height:100%;min-height:260px;max-height:600px}
+.pick{display:grid;gap:12px}
+.pick a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:14px 18px;border-radius:12px;background:#fff;color:#102e31;text-decoration:none}
+.pick b{font-size:19px}.pick a span{flex-basis:100%;color:#46605f;font-size:15px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 32px;margin-bottom:26px}
+.head p{color:var(--soft);margin-top:8px}.price{font-size:clamp(28px,4vw,40px);font-weight:800;line-height:1.1;white-space:nowrap}
+.sea .head p{color:#c5dfdf}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 24px;margin:28px 0}
+.facts div{border-top:2px solid var(--line);padding-top:10px}.sea .facts div{border-color:#3d7a80}
+dt{font-size:14px;color:var(--soft)}.sea dt{color:#c5dfdf}dd{font-weight:700;font-size:20px;line-height:1.25}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 30px}
+.grid button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:8px;overflow:hidden}.grid img{aspect-ratio:3/2}
+.plan{grid-template-columns:repeat(2,minmax(0,460px))}.plan img{aspect-ratio:1;object-fit:contain;background:#fff}.plan button{border:1px solid var(--line)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;background:var(--bg);border-radius:12px;padding:20px}
+label{display:grid;gap:5px;font-size:15px;font-weight:700;align-content:start}.wide{grid-column:1/-1}[hidden]{display:none!important}
+input,select,textarea{font:16px/1.4 Figtree,system-ui,sans-serif;width:100%;min-height:46px;padding:10px 12px;border:1px solid var(--soft);border-radius:8px;background:var(--bg);color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}a.btn{display:inline-flex;align-items:center;text-decoration:none}.btn.alt{background:var(--sea);color:#fff}
+#err{font-weight:700;color:light-dark(#b02a0c,#ff9c84)}.note{font-size:15px;color:var(--soft)}.note a{color:inherit}
+.btn{font:700 16px Figtree,system-ui,sans-serif;min-height:46px;padding:10px 20px;border:0;border-radius:999px;background:var(--coral);color:#2a0d05;cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px)}
+ol{padding-left:22px;display:grid;gap:10px;margin:18px 0 24px}
+pre{white-space:pre-wrap;font:16px/1.6 Figtree,system-ui,sans-serif;background:var(--bg);border-radius:12px;padding:18px 20px;margin:0 0 16px}
+details{border-top:1px solid var(--line);padding:4px 0}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;padding:12px 0}details p{padding-bottom:16px;max-width:66ch}
+dialog{border:0;padding:0;margin:auto;background:#061a1c;color:#fff;border-radius:12px;width:min(940px,94vw)}dialog::backdrop{background:#000c}
+dialog img{max-height:74vh;object-fit:contain}dialog div{display:flex;gap:8px;align-items:center;padding:10px 12px}dialog span{flex:1;font-size:15px}
+dialog button{min-width:44px;min-height:44px;border:0;border-radius:8px;background:#1d4a4e;color:#fff;font:700 15px Figtree,sans-serif;cursor:pointer;padding:0 14px}
+footer{font-size:15px;color:var(--soft)}
+@media(max-width:760px){.hero,.two,form{grid-template-columns:minmax(0,1fr)}.hero>img{order:-1;max-height:270px}.grid,.facts{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="hero"><div>
+<h1>Three Abu Dhabi apartments, for sale by the owners</h1>
+<p>Prices, sizes, tenancy, photos and how to view. Everything agents usually ask is on this page.</p>
+<nav class="pick">
+<a href="#al-muneera"><b>Al Muneera, 2 bedrooms</b><b>AED 2,700,000</b><span>1,497 sq ft, partial sea view, rented at AED 160,000 a year</span></a>
+<a href="#waters-edge"><b>Water’s Edge studio, Yas Island</b><b>AED 1,290,000</b><span>482 sq ft, full sea and F1 view, rented at AED 75,000 a year</span></a>
+<a href="#bay-residence"><b>The Bay Residence 2, 1 bedroom</b><b>AED 1,870,000</b><span>Yas Bay, 927 sq ft with balcony, off-plan, handover expected end of 2027</span></a>
+</nav></div><img src="img/m/1378.jpg" alt="The beach at Al Muneera with the apartment buildings behind"></header>
+
+<main>
+<section class="band" id="al-muneera"><div class="in">
+<div class="head"><div><h2>Al Muneera, 2 bedrooms</h2><p>Al Rahba 1, Block B, 11th floor, Al Raha Beach</p></div><div class="price">AED 2,700,000</div></div>
+<dl class="facts">
+<div><dt>Size</dt><dd>139.04 m² / 1,497 sq ft</dd></div><div><dt>Price per sq ft</dt><dd>AED 1,804</dd></div>
+<div><dt>View</dt><dd>Partial sea view</dd></div><div><dt>Parking</dt><dd>1 underground space</dd></div>
+<div><dt>Furniture</dt><dd>Fully furnished, included in the price</dd></div><div><dt>Current rent</dt><dd>AED 160,000 a year, 1 cheque</dd></div>
+<div><dt>Gross yield at asking price</dt><dd>5.9%</dd></div><div><dt>Tenancy ends</dt><dd>26 June 2027</dd></div>
+<div><dt>Sale terms</dt><dd>Pro rata rent refund to the buyer</dd></div><div><dt>Short-term rental</dt><dd>Suitable for Airbnb</dd></div>
+<div><dt>Airbnb income, owner’s figure</dt><dd>AED 190,000 a year</dd></div><div><dt>Madhmoun</dt><dd>Not available</dd></div></dl>
+<h3>Inside</h3><div class="grid" data-g="in"></div>
+<h3>Balcony and view</h3><div class="grid" data-g="out"></div>
+<h3>The community</h3><p>Beach, pool, gym, sauna, steam room, games room, playground, and shops along the promenade.</p><div class="grid" data-g="com"></div>
+<button class="btn" data-copy="m">Copy details for your client</button>
+</div></section>
+
+<section class="band sea" id="waters-edge"><div class="in">
+<div class="head"><div><h2>Water’s Edge studio, Yas Island</h2><p>Building 10, 4th floor, developed by Aldar</p></div><div class="price">AED 1,290,000</div></div>
+<dl class="facts">
+<div><dt>Size</dt><dd>44.71 m² / 482 sq ft</dd></div><div><dt>Price per sq ft</dt><dd>AED 2,676</dd></div>
+<div><dt>View</dt><dd>Full sea view and F1 view</dd></div><div><dt>Parking</dt><dd>1 space</dd></div>
+<div><dt>Furniture</dt><dd>Fully furnished, all furniture and equipment included</dd></div><div><dt>Current rent</dt><dd>AED 75,000 a year, 3 cheques</dd></div>
+<div><dt>Gross yield at asking price</dt><dd>5.8%</dd></div><div><dt>Tenancy ends</dt><dd>18 September 2027</dd></div>
+<div><dt>Sale terms</dt><dd>Pro rata rent refund to the buyer</dd></div><div><dt>Short-term rental</dt><dd>Suitable for Airbnb</dd></div>
+<div><dt>Airbnb net income, owner’s figure</dt><dd>AED 90,000 to 100,000 a year</dd></div><div><dt>Madhmoun</dt><dd>Not available</dd></div></dl>
+<h3>Inside</h3><div class="grid" data-g="win"></div>
+<h3>Views</h3><div class="grid" data-g="wout"></div>
+<h3>The community</h3><p>Pools, gym and a supermarket.</p><div class="grid" data-g="wcom"></div>
+<button class="btn" data-copy="w">Copy details for your client</button>
+</div></section>
+
+<section class="band" id="bay-residence"><div class="in">
+<div class="head"><div><h2>The Bay Residence 2, 1 bedroom</h2><p>Yas Bay, Yas Island, 5th floor, developed by Baraka</p></div><div class="price">AED 1,870,000</div></div>
+<dl class="facts">
+<div><dt>Total size</dt><dd>86.1 m² / 927 sq ft</dd></div><div><dt>Inside and balcony</dt><dd>747 sq ft and 180 sq ft</dd></div>
+<div><dt>Price per sq ft, total size</dt><dd>AED 2,017</dd></div><div><dt>Parking</dt><dd>1 space</dd></div>
+<div><dt>Status</dt><dd>Off-plan, under construction</dd></div><div><dt>Expected handover</dt><dd>31 December 2027, developer’s estimate</dd></div>
+<div><dt>Type of sale</dt><dd>Resale of the purchase contract</dd></div><div><dt>Direction of view</dt><dd>Yas Bay and Yas Marina Circuit</dd></div></dl>
+<h3>Floor plan and view</h3><p>One bedroom, bathroom, guest toilet, laundry, kitchen open to the living and dining area, and a 6.9 m wide balcony. The red lines on the map show the directions of the view.</p><div class="grid plan" data-g="bay"></div>
+<p style="margin-bottom:22px">The floor plan is the developer’s and is indicative, so final sizes can differ. The asking price includes the remaining payments to the developer. Ask us for the payment dates and the transfer steps.</p>
+<button class="btn" data-copy="b">Copy details for your client</button>
+</div></section>
+
+<section class="band sand" id="viewing"><div class="in two">
+<div><h2>Book a viewing or make an offer</h2><ol>
+<li>Fill in the form.</li>
+<li>Send it by email, or copy it into the WhatsApp chat where you received this link.</li>
+<li>Community security needs the visiting agent’s Emirates ID. Send it only once a time is agreed.</li>
+<li>We arrange the gate access and confirm. Al Muneera and Water’s Edge are tenanted, so please allow some notice.</li></ol>
+<p>At Water’s Edge, security asks that viewings finish before 7 pm. The Bay Residence 2 is under construction, so there is no apartment to view yet.</p></div>
+<form id="req" novalidate>
+<label for="f-type">What is it about?<select id="f-type"><option>Viewing request</option><option>Offer</option><option>Question</option></select></label>
+<label for="f-apt">Apartment<select id="f-apt"><option>Al Muneera, 2 bedrooms</option><option>Water’s Edge studio</option><option>The Bay Residence 2, 1 bedroom</option></select></label>
+<label for="f-name">Your name<input id="f-name" autocomplete="name"></label>
+<label for="f-agency">Agency, if any<input id="f-agency" autocomplete="organization"></label>
+<label for="f-phone">Phone or WhatsApp<input id="f-phone" type="tel" autocomplete="tel"></label>
+<label for="f-pay">Buyer pays by<select id="f-pay"><option>Not decided</option><option>Cash</option><option>Mortgage</option></select></label>
+<label for="f-time" data-for="Viewing request">Preferred day and time<input id="f-time"></label>
+<label for="f-time2" data-for="Viewing request">Second option<input id="f-time2"></label>
+<label for="f-amount" data-for="Offer" hidden>Offer in AED<input id="f-amount" inputmode="numeric"></label>
+<label for="f-transfer" data-for="Offer" hidden>Intended transfer date<input id="f-transfer"></label>
+<label for="f-msg" class="wide">Message<textarea id="f-msg" rows="3"></textarea></label>
+<p id="err" class="wide" role="alert" hidden></p>
+<div class="acts wide"><a class="btn" id="mail" href="mailto:t.d.szucs@gmail.com">Open in email app</a><a class="btn alt" id="gmail" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=t.d.szucs@gmail.com">Open in Gmail</a><button type="button" class="btn alt" data-copy="r">Copy message</button></div>
+<p class="note wide">The email opens already filled in. Press send there to finish. If nothing opens, copy the message and send it to <a href="mailto:t.d.szucs@gmail.com">t.d.szucs@gmail.com</a> or in our WhatsApp chat.</p>
+</form>
+</div></section>
+
+<section class="band" id="questions"><div class="in"><h2 style="margin-bottom:22px">Common questions</h2>
+<details open><summary>Are they still available?</summary><p>Yes. Apartments listed on this page are available. A sold one is removed.</p></details>
+<details><summary>Are they for rent?</summary><p>No. All three are for sale only. Al Muneera and Water’s Edge are already rented, and The Bay Residence 2 is not built yet.</p></details>
+<details><summary>Can the buyer move into the Al Muneera apartment?</summary><p>The lease runs to 26 June 2027. It provides for two months’ notice to the tenant if the apartment is sold and the new owner wants it vacant. Buyers should confirm the process with their own agent or adviser.</p></details>
+<details><summary>What does the rent refund mean?</summary><p>Al Muneera and Water’s Edge are sold with their current tenants. The buyer receives a pro rata refund of the rent already paid for the part of the lease that remains after the sale.</p></details>
+<details><summary>Can I bring an offer?</summary><p>Yes. Choose “Offer” in the <a href="#viewing" style="color:inherit">form</a> and send it by email, or in our WhatsApp chat.</p></details>
+</div></section>
+</main>
+<footer class="band sea" style="color:#c5dfdf;padding-block:28px"><div class="in">Offered directly by the owners. Yields are the yearly rent divided by the asking price, before service charges and other costs. Airbnb income figures are the owners’ own and are not guaranteed. Details are given in good faith and should be checked before purchase.</div></footer>
+
+<dialog id="box" aria-label="Photo viewer"><img alt=""><div><span></span><button data-s="-1">Previous</button><button data-s="1">Next</button><button data-s="0">Close</button></div></dialog>
+<script>{
+const P={in:[['m/1350','Living room'],['m/1351','Living room and balcony doors'],['m/1352','Living and dining area'],['m/1356','Open-plan living and dining'],['m/1353','Living room'],['m/1354','Dining area'],['m/1357','Kitchen'],['m/1355','Guest toilet'],['m/1364','Main bedroom'],['m/1367','Main bedroom'],['m/1365','Main bedroom with desk'],['m/1363','Main bedroom windows'],['m/1366','Main bedroom and balcony doors'],['m/1368','Fitted wardrobes'],['m/1369','Bathroom with shower'],['m/1370','Bathroom with bath'],['m/1362','Shower room'],['m/1358','Second bedroom'],['m/1359','Second bedroom with desk'],['m/1360','Second bedroom'],['m/1361','Second bedroom wardrobes']],
+out:[['m/1373','Balcony'],['m/1372','View over the canal'],['m/1371','Balcony']],
+com:[['m/1378','Beach'],['m/1375','Swimming pool'],['m/1374','Gym'],['m/1383','Fountain plaza'],['m/1379','Promenade'],['m/1377','Gardens'],['m/1376','Shaded playground'],['m/1382','Al Raha Beach'],['m/1381','Plaza'],['m/1380','Shops'],['m/1384','Sauna'],['m/1385','Steam room'],['m/1386','Table tennis'],['m/1388','Billiards'],['m/1387','Table football']],
+win:[['w/3240','Studio with balcony'],['w/2965','Bed and balcony doors'],['w/3244','Dining and TV area'],['w/3242','Kitchen']],
+wout:[['w/2912','Sunset over Yas Island'],['w/3241','View over the water from Water’s Edge']],
+wcom:[['w/0827','Swimming pool'],['w/0826','Shaded pool'],['w/0825','Gym'],['w/0828','Gym, cardio area'],['w/0824','Supermarket'],['w/0823','Next to Yas Marina Circuit']],
+bay:[['b/plan','Floor plan, 1 bedroom type B (Baraka)'],['b/map','Directions of the view, owner’s sketch. Map: Google']]};
+const all=[],$=s=>document.querySelector(s),box=$('#box');let at=0;
+for(const g in P)$(`[data-g=${g}]`).innerHTML=P[g].map(([f,t])=>{all.push([f,t]);return `<button data-i="${all.length-1}" aria-label="Enlarge: ${t}"><img loading="lazy" src="img/${f.replace('/','/t/')}.jpg" alt="${t}"></button>`}).join('');
+const show=i=>{at=(i+all.length)%all.length;const im=box.querySelector('img');im.src=`img/${all[at][0]}.jpg`;im.alt=all[at][1];box.querySelector('span').textContent=`${all[at][1]} (${at+1} of ${all.length})`};
+const T={m:`For sale: 2-bedroom apartment, Al Muneera, Al Raha Beach, Abu Dhabi
+Al Rahba 1, Block B, 11th floor, partial sea view
+139.04 m² / 1,497 sq ft, 1 underground parking space, fully furnished (included)
+Asking price: AED 2,700,000
+Rented at AED 160,000 a year (1 cheque) until 26 June 2027
+Available for sale with a pro rata rent refund to the buyer
+Suitable for Airbnb, income AED 190,000 a year (owner's figure)
+No Madhmoun available`,w:`For sale: studio, Water’s Edge, Yas Island, Abu Dhabi
+Building 10, 4th floor, full sea view and F1 view
+44.71 m² / 482 sq ft, 1 parking space, fully furnished (all furniture and equipment included)
+Asking price: AED 1,290,000
+Rented at AED 75,000 a year (3 cheques) until 18 September 2027
+Available for sale with a pro rata rent refund to the buyer
+Suitable for Airbnb, net income AED 90,000 to 100,000 a year (owner's figure)
+No Madhmoun available`,b:`For sale: off-plan 1-bedroom apartment, The Bay Residence 2, Yas Bay, Yas Island, Abu Dhabi
+5th floor, 1 parking space, view towards Yas Bay and Yas Marina Circuit
+86.1 m² / 927 sq ft in total (747 sq ft inside, 180 sq ft balcony)
+Developer: Baraka, expected handover 31 December 2027
+Asking price: AED 1,870,000, including the remaining payments to the developer`,get r(){return text()}};
+const TO='t.d.szucs@gmail.com',v=i=>$('#f-'+i).value.trim(),F=[['type','Request'],['apt','Apartment'],['name','Name'],['agency','Agency'],['phone','Phone or WhatsApp'],['pay','Buyer pays by'],['time','Preferred day and time','Viewing request'],['time2','Second option','Viewing request'],['amount','Offer in AED','Offer'],['transfer','Intended transfer date','Offer'],['msg','Message']];
+const text=()=>F.filter(([i,,k])=>v(i)&&(!k||k==v('type'))).map(([i,t])=>`${t}: ${v(i)}`).join('\n');
+const sync=()=>{const e=encodeURIComponent,su=e(`${v('type')}: ${v('apt')}`),bo=e(text().replace(/\n/g,'\r\n'));
+$('#mail').href=`mailto:${TO}?subject=${su}&body=${bo}`;$('#gmail').href=`https://mail.google.com/mail/?view=cm&fs=1&to=${e(TO)}&su=${su}&body=${bo}`;
+document.querySelectorAll('[data-for]').forEach(l=>l.hidden=l.dataset.for!=v('type'));$('#err').hidden=true};
+const missing=()=>{const m=!v('name')?['name','Please add your name.']:!v('phone')?['phone','Please add a phone or WhatsApp number.']:v('type')=='Offer'&&!v('amount')?['amount','Please add the offer amount.']:v('type')=='Question'&&!v('msg')?['msg','Please write your question.']:0;
+if(m){$('#err').textContent=m[1];$('#err').hidden=false;$('#f-'+m[0]).focus()}return m};
+$('#req').addEventListener('input',sync);$('#req').addEventListener('change',sync);$('#req').addEventListener('submit',e=>e.preventDefault());
+for(const i of ['#mail','#gmail'])$(i).addEventListener('click',e=>{if(missing())e.preventDefault()});sync();
+addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+if(b.dataset.i){show(+b.dataset.i);box.showModal()}
+if(b.dataset.s)+b.dataset.s?show(at+ +b.dataset.s):box.close();
+if(b.dataset.copy=='r'&&missing())return;
+if(b.dataset.copy){const o=b.dataset.o||=b.textContent;try{await navigator.clipboard.writeText(T[b.dataset.copy]);b.textContent='Copied'}catch{b.textContent='Copy failed, please select the text'}setTimeout(()=>b.textContent=o,2200)}});
+addEventListener('keydown',e=>{if(box.open&&/Arrow(Left|Right)/.test(e.key))show(at+(e.key=='ArrowRight'?1:-1))});
+}</script><script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script></body></html>
