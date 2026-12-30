@@ -35,6 +35,7 @@ label{display:grid;gap:5px;font-size:15px;font-weight:700;align-content:start}.w
 input,select,textarea{font:16px/1.4 Figtree,system-ui,sans-serif;width:100%;min-height:46px;padding:10px 12px;border:1px solid var(--soft);border-radius:8px;background:var(--bg);color:var(--ink)}
 .acts{display:flex;flex-wrap:wrap;gap:10px}a.btn{display:inline-flex;align-items:center;text-decoration:none}.btn.alt{background:var(--sea);color:#fff}
 #err{font-weight:700;color:light-dark(#b02a0c,#ff9c84)}.note{font-size:15px;color:var(--soft)}.note a{color:inherit}
+.pin{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700;color:inherit}
 .btn{font:700 16px Figtree,system-ui,sans-serif;min-height:46px;padding:10px 20px;border:0;border-radius:999px;background:var(--coral);color:#2a0d05;cursor:pointer}
 :focus-visible{outline:3px solid var(--coral);outline-offset:3px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px)}
@@ -60,7 +61,7 @@ footer{font-size:15px;color:var(--soft)}
 
 <main>
 <section class="band" id="al-muneera"><div class="in">
-<div class="head"><div><h2>Al Muneera, 2 bedrooms</h2><p>Al Rahba 1, Block B, 11th floor, Al Raha Beach</p></div><div class="price">AED 2,700,000</div></div>
+<div class="head"><div><h2>Al Muneera, 2 bedrooms</h2><p>Al Rahba 1, Block B, 11th floor, Al Raha Beach</p><p><a class="pin" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=24.45166%2C54.60367"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#ff6b4a" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></svg>Al Muneera on Google Maps</a></p></div><div class="price">AED 2,700,000</div></div>
 <dl class="facts">
 <div><dt>Size</dt><dd>139.04 m² / 1,497 sq ft</dd></div><div><dt>Price per sq ft</dt><dd>AED 1,804</dd></div>
 <div><dt>View</dt><dd>Partial sea view</dd></div><div><dt>Parking</dt><dd>1 underground space</dd></div>
@@ -75,7 +76,7 @@ footer{font-size:15px;color:var(--soft)}
 </div></section>
 
 <section class="band sea" id="waters-edge"><div class="in">
-<div class="head"><div><h2>Water’s Edge studio, Yas Island</h2><p>Building 10, 4th floor, developed by Aldar</p></div><div class="price">AED 1,290,000</div></div>
+<div class="head"><div><h2>Water’s Edge studio, Yas Island</h2><p>Building 10, 4th floor, developed by Aldar</p><p><a class="pin" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=24.48038%2C54.61617"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#ff6b4a" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></svg>Water’s Edge on Google Maps</a></p></div><div class="price">AED 1,290,000</div></div>
 <dl class="facts">
 <div><dt>Size</dt><dd>44.71 m² / 482 sq ft</dd></div><div><dt>Price per sq ft</dt><dd>AED 2,676</dd></div>
 <div><dt>View</dt><dd>Full sea view and F1 view</dd></div><div><dt>Parking</dt><dd>1 space</dd></div>
@@ -90,7 +91,7 @@ footer{font-size:15px;color:var(--soft)}
 </div></section>
 
 <section class="band" id="bay-residence"><div class="in">
-<div class="head"><div><h2>The Bay Residence 2, 1 bedroom</h2><p>Yas Bay, Yas Island, 5th floor, developed by Baraka</p></div><div class="price">AED 1,870,000</div></div>
+<div class="head"><div><h2>The Bay Residence 2, 1 bedroom</h2><p>Yas Bay, Yas Island, 5th floor, developed by Baraka</p><p><a class="pin" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=The+Bay+Residence+Yas+Bay+Abu+Dhabi"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#ff6b4a" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></svg>The Bay Residence on Google Maps</a></p></div><div class="price">AED 1,870,000</div></div>
 <dl class="facts">
 <div><dt>Total size</dt><dd>86.1 m² / 927 sq ft</dd></div><div><dt>Inside and balcony</dt><dd>747 sq ft and 180 sq ft</dd></div>
 <div><dt>Price per sq ft, total size</dt><dd>AED 2,017</dd></div><div><dt>Parking</dt><dd>1 space</dd></div>
@@ -155,18 +156,21 @@ Asking price: AED 2,700,000
 Rented at AED 160,000 a year (1 cheque) until 26 June 2027
 Available for sale with a pro rata rent refund to the buyer
 Suitable for Airbnb, net income about AED 190,000 a year (owner's figure)
-No Madhmoun available`,w:`For sale: studio, Water’s Edge, Yas Island, Abu Dhabi
+No Madhmoun available
+Map: https://www.google.com/maps/search/?api=1&query=24.45166%2C54.60367`,w:`For sale: studio, Water’s Edge, Yas Island, Abu Dhabi
 Building 10, 4th floor, full sea view and F1 view
 44.71 m² / 482 sq ft, 1 parking space, fully furnished (all furniture and equipment included)
 Asking price: AED 1,290,000
 Rented at AED 75,000 a year (3 cheques) until 18 September 2027
 Available for sale with a pro rata rent refund to the buyer
 Suitable for Airbnb, net income AED 90,000 to 100,000 a year (owner's figure)
-No Madhmoun available`,b:`For sale: off-plan 1-bedroom apartment, The Bay Residence 2, Yas Bay, Yas Island, Abu Dhabi
+No Madhmoun available
+Map: https://www.google.com/maps/search/?api=1&query=24.48038%2C54.61617`,b:`For sale: off-plan 1-bedroom apartment, The Bay Residence 2, Yas Bay, Yas Island, Abu Dhabi
 5th floor, 1 parking space, view towards Yas Bay and Yas Marina Circuit
 86.1 m² / 927 sq ft in total (747 sq ft inside, 180 sq ft balcony)
 Developer: Baraka, expected handover 31 December 2027
-Asking price: AED 1,870,000, including the remaining payments to the developer`,get r(){return text()}};
+Asking price: AED 1,870,000, including the remaining payments to the developer
+Map: https://www.google.com/maps/search/?api=1&query=The+Bay+Residence+Yas+Bay+Abu+Dhabi`,get r(){return text()}};
 const TO='t.d.szucs@gmail.com',v=i=>$('#f-'+i).value.trim(),F=[['type','Request'],['apt','Apartment'],['name','Name'],['agency','Agency'],['phone','Phone or WhatsApp'],['pay','Buyer pays by'],['time','Preferred day and time','Viewing request'],['time2','Second option','Viewing request'],['amount','Offer in AED','Offer'],['transfer','Intended transfer date','Offer'],['msg','Message']];
 const text=()=>F.filter(([i,,k])=>v(i)&&(!k||k==v('type'))).map(([i,t])=>`${t}: ${v(i)}`).join('\n');
 const sync=()=>{const e=encodeURIComponent,su=e(`${v('type')}: ${v('apt')}`),bo=e(text().replace(/\n/g,'\r\n'));
